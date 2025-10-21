@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodWave — Eat local</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+  <header class="bg-white shadow">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold text-indigo-600">FoodWave</h1>
+      <nav class="space-x-4">
+        <a href="#" class="text-gray-600 hover:text-indigo-600">Sign in</a>
+        <a href="checkout.html" class="text-gray-600 hover:text-indigo-600">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-8">
+    <section class="mb-6">
+      <div class="flex items-center justify-between">
+        <h2 class="text-xl font-semibold">Nearby restaurants</h2>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a href="restaurant.html" class="block bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+        <div class="flex items-start">
+          <img src="https://picsum.photos/seed/1/120/80" alt="thumb" class="w-28 h-20 rounded-md object-cover mr-4">
+          <div>
+            <h3 class="text-lg font-bold">La Trattoria</h3>
+            <p class="text-sm text-gray-600">Italian • Pizza • Pasta</p>
+            <div class="mt-2 text-sm text-gray-500">⭐ 4.6 • 25-35 mins • $</div>
+          </div>
+        </div>
+      </a>
+
+      <a href="restaurant.html" class="block bg-white rounded-lg shadow hover:shadow-lg transition p-4">
+        <div class="flex items-start">
+          <img src="https://picsum.photos/seed/2/120/80" alt="thumb" class="w-28 h-20 rounded-md object-cover mr-4">
+          <div>
+            <h3 class="text-lg font-bold">Kebab King</h3>
+            <p class="text-sm text-gray-600">Middle Eastern • Grill</p>
+            <div class="mt-2 text-sm text-gray-500">⭐ 4.4 • 20-30 mins • $</div>
+          </div>
+        </div>
+      </a>
+    </section>
+  </main>
+  <footer class="text-center text-sm text-gray-500 py-6">Prototype — FoodWave</footer>
+</body>
+</html>
